@@ -1,0 +1,92 @@
+/* ==========================================================================
+   AMBIENT GLASS BACKDROP — Subtle Mouse-Reactive 3D Glass Tubes for Empty Pages
+   ========================================================================== */
+
+.ambient-glass-stage {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+  perspective: 1200px;
+}
+
+.ambient-glass-layer {
+  position: absolute;
+  width: min(62vw, 680px);
+  height: min(62vw, 680px);
+  will-change: transform;
+}
+
+.ambient-glass-left {
+  top: -8%;
+  left: -10%;
+}
+
+.ambient-glass-right {
+  bottom: -14%;
+  right: -10%;
+}
+
+.ambient-glass-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  mix-blend-mode: multiply;
+  opacity: 0.42;
+  filter: contrast(1.06) saturate(1.1);
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, #000000 36%, transparent 72%);
+  mask-image: radial-gradient(circle at 50% 50%, #000000 36%, transparent 72%);
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.ambient-glass-img-flip {
+  transform: rotate(180deg);
+}
+
+.dark .ambient-glass-img {
+  mix-blend-mode: screen;
+  opacity: 0.38;
+  filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(1.2) saturate(1.18);
+}
+
+/* Keep foreground page content crisply layered above the ambient tubes */
+.ambient-glass-page-content {
+  position: relative;
+  z-index: 2;
+}
+
+.ambient-glass-card {
+  background: rgba(255, 255, 255, 0.72) !important;
+  backdrop-filter: blur(18px) saturate(140%) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(140%) !important;
+  border: 1px solid rgba(166, 213, 221, 0.45) !important;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ambient-glass-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 28px 60px -18px rgba(45, 125, 144, 0.22) !important;
+}
+
+.dark .ambient-glass-card {
+  background: rgba(10, 24, 30, 0.68) !important;
+  border-color: rgba(166, 213, 221, 0.2) !important;
+}
+
+.dark .ambient-glass-card:hover {
+  box-shadow: 0 28px 64px rgba(0, 0, 0, 0.55) !important;
+}
+
+@media (max-width: 767px) {
+  .ambient-glass-layer {
+    width: 82vw;
+    height: 82vw;
+  }
+
+  .ambient-glass-img {
+    opacity: 0.3;
+  }
+}

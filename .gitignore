@@ -1,0 +1,24 @@
+# Environment variables & secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+*.env
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Logs & OS junk
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Keys, certs & DB dumps
+*.pem
+*.key
+*.sql
+*.dump
