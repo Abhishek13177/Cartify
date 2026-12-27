@@ -55,7 +55,7 @@
   opacity: 0;
   pointer-events: none;
   mix-blend-mode: multiply;
-  filter: blur(3px) brightness(1.24) contrast(1.22) saturate(1.1);
+  filter: blur(1.5px) brightness(1.24) contrast(1.22) saturate(1.1);
   -webkit-mask-image: radial-gradient(ellipse 38% 60% at 50% 50%, #000000 42%, transparent 82%);
   mask-image: radial-gradient(ellipse 38% 60% at 50% 50%, #000000 42%, transparent 82%);
   transition: opacity 0.35s cubic-bezier(0.22, 1, 0.36, 1);
@@ -72,7 +72,7 @@
 
 .dark .hero-morph-video {
   mix-blend-mode: screen;
-  filter: blur(3px) invert(1) hue-rotate(180deg) brightness(0.92) contrast(1.38) saturate(1.22);
+  filter: blur(1.5px) invert(1) hue-rotate(180deg) brightness(0.92) contrast(1.38) saturate(1.22);
   -webkit-mask-image: radial-gradient(ellipse 38% 60% at 50% 50%, #000000 42%, transparent 82%);
   mask-image: radial-gradient(ellipse 38% 60% at 50% 50%, #000000 42%, transparent 82%);
 }
