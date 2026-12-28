@@ -193,4 +193,4 @@ Frontend runs on `http://localhost:5173`.
 
 ## 📄 License
 
-This project is open for learning and portfolio demonstration.
+This project is licensed for personal viewing and evaluation only. Feel free to explore the code, but please do not redistribute or claim it as your own work.
